@@ -1,10 +1,10 @@
 # BÀI LÀM – ĐÁNH GIÁ NĂNG LỰC FRONTEND (K24)
 
 - **Mã đề:** 02
-- **Họ tên:**
-- **Lớp:**
+- **Họ tên:*Vũ Văn Đoàn*
+- **Lớp:*CNTT04*
 - **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
+- **Hệ điều hành (Windows/macOS):*Windown*
 - **Mã commit P2 đã nộp trước phút 90 (gõ `git log --oneline -1`):**
 - **Phiên bản Node.js (gõ `node -v`):**
 
